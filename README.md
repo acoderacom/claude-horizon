@@ -45,7 +45,8 @@ Copy `CLAUDE.md`, `customizations.md` and the `THEME.md` for your Horizon versio
   "current": "4.4.0",
   "versions": {
     "4.4.0": { "status": "supported", "horizonCommit": "b2b74b0ade1ca0bf9a22b60aad5df2b49c20cd7a" },
-    "4.2.0": { "status": "supported", "horizonCommit": "f9aef27cd24723119fca896eea43bdeda9961022" }
+    "4.2.0": { "status": "supported", "horizonCommit": "f9aef27cd24723119fca896eea43bdeda9961022" },
+    "4.1.1": { "status": "supported", "horizonCommit": "97f7fae1bfb8d34576e5debca88a441d72355dc4" }
   }
 }
 ```
@@ -56,7 +57,7 @@ Copy `CLAUDE.md`, `customizations.md` and the `THEME.md` for your Horizon versio
 | `status` | `supported`: stores on it pass setup's check. `draft`: its `THEME.md` is being written, and setup doesn't accept it yet. `retired`: no longer accepted; stores on it are told to move to `current` |
 | `horizonCommit` | The [Shopify/horizon](https://github.com/Shopify/horizon) commit the spec was written against, which setup downloads; required for `supported` versions |
 
-Usually only `current` is supported. During a move to a new version, mark both as supported for a while, then retire the old one.
+Older versions can stay `supported` next to `current`; stores on them keep their version. Retire one when you no longer want new setups on it.
 
 ### Adding a Horizon version
 
