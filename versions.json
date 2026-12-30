@@ -8,6 +8,10 @@
     "4.2.0": {
       "status": "supported",
       "horizonCommit": "f9aef27cd24723119fca896eea43bdeda9961022"
+    },
+    "4.1.1": {
+      "status": "supported",
+      "horizonCommit": "97f7fae1bfb8d34576e5debca88a441d72355dc4"
     }
   }
 }
